@@ -1,0 +1,27 @@
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+}
+
+h1 {
+    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif;color: darkturquoise;
+}
+.label {color: darkturquoise; font-style: normal;}
+
+h2 {
+    font-size: 1rem;
+}
+
+dt strong { font-style:italic; color: red}
+dt {
+    font-weight: bold;
+}
+.price {color: grey;}
+
+strong {
+    font-style: italic;
+}
+p1 {color: darkturquoise; font-style: italic;}
