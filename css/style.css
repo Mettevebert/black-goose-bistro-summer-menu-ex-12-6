@@ -25,3 +25,8 @@ strong {
     font-style: italic;
 }
 p1 {color: darkturquoise; font-style: italic;}
+
+body {
+  font-family: Georgia, serif;
+  line-height: 1.75;
+}
