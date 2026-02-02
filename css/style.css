@@ -6,8 +6,6 @@ body {
     font-family: Verdana, sans-serif;
 }
 
-h1 {
-    font: 400 2.5rem "Julius Sans One", Verdana, sans-serif;color: darkturquoise;
 }
 .label {color: darkturquoise; font-style: normal;}
 
@@ -29,4 +27,9 @@ p1 {color: darkturquoise; font-style: italic;}
 body {
   font-family: Georgia, serif;
   line-height: 1.75;
+}
+
+h1 {
+  font: bold 1.5em "Marko One", Georgia, serif;
+  color: olivedrab;
 }
