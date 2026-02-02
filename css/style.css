@@ -6,6 +6,15 @@ body {
     font-family: Verdana, sans-serif;
 }
 
+h1, h2, #info {
+  text-align: center;
+}
+
+h2 {
+  font-size: 1em;
+  text-transform: uppercase;
+  letter-spacing: .5em;
+  color: cadetblue;
 }
 .label {color: darkturquoise; font-style: normal;}
 
